@@ -44,7 +44,7 @@ python -m pip install -r requirements-render.txt
 python render.py runs/demo.mp4
 ```
 
-Rendering requires an OpenGL context. The [video](figures/demo.mp4) shows two pairs of six-second simulations at real-time speed. Pinky uses validation start 31 (seed 5927607605915811) to illustrate an early switch. Clock and both dice demos use the nominal start. The README loop shows the second pair. Face history and turn totals are overlays computed after simulation.
+Rendering requires an OpenGL context. The [video](figures/demo.mp4) shows two pairs of six-second simulations at real-time speed. Pinky uses validation start 31 (seed 5927607605915811) to illustrate an early switch. Clock and both dice demos use the nominal start. The README loop shows both pairs in the same order as the video. Face history and turn totals are overlays computed after simulation.
 
 ## Provenance
 

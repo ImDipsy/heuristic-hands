@@ -3,7 +3,7 @@
 <p align="center">Wuji Hand 2.1 · Tiny controllers in MuJoCo</p>
 
 <p align="center">
-  <a href="figures/demo.mp4"><img src="figures/hands.gif" width="100%" alt="Clock rotates two balls while Lite tumbles a colored die. Both use time alone."></a>
+  <a href="figures/demo.mp4"><img src="figures/hands.gif" width="100%" alt="Pinky rotates two balls while Paced flips a die with nine stops. Clock and Lite then show ball rotation and continuous flips."></a>
 </p>
 
 <p align="center">
@@ -13,9 +13,7 @@
   <a href="REPRODUCE.md">Reproduce</a>
 </p>
 
-**315 bytes of Python. Two dexterous manipulation tasks.**
-
-Clock and Lite use time alone to control all 20 joints. Pinky adds 64 bytes to Clock and adjusts the timing using two little-finger joint angles.
+**Clock and Lite use just 315 bytes of Python combined.** Both drive 20 joints using time alone. Pinky adds feedback from two little-finger joints. Paced varies the timing to pause between flips.
 
 Byte counts include all controller parameters, timing logic and decoding.
 
@@ -23,11 +21,12 @@ Byte counts include all controller parameters, timing logic and decoding.
 |:---|:---|---:|
 | [Clock · 144 B](baoding/clock.py) | Balls · 60 s | **95.51%** (489/512) |
 | [Pinky · 208 B](baoding/pinky.py) | Balls · 60 s | **98.63%** (505/512) |
-| [Lite · 171 B](dice/lite.py) | Continuous flips · 6 s | **96.48%** (247/256) |
+| [Lite · 171 B](dice/lite.py) | [Continuous flips](dice/README.md#continuous-flips) · 6 s | **96.48%** (247/256) |
+| [Paced · 218 B](dice/paced.py) | [9 ordered stops](dice/README.md#paced-flips) · 6 s | **89.84%** (230/256) |
 
-All rates use held-out starts in simulation. Clock and Pinky share the same 512 starts.
+**Dice scoring.** Lite requires continuous flipping with no fixed face order. Paced adds nine stops in a fixed sequence, each held for at least 120 ms, ending on 3.
 
-**Bonus · [Paced flips, 218 B](dice/README.md#paced-flips)** — Watch the die make nine stops in a fixed order in the first six seconds of the [video](figures/demo.mp4).
+All tests use held-out starts in MuJoCo. Clock and Pinky share 512 starts. The dice scores use separate sets of 256 starts.
 
 ## Quick Start
 

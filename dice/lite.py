@@ -1,0 +1,1 @@
+p=lambda t,h,g:[(x-58)*.04 for x in b"AC=HSL3%'41'``^IIXZLQ^O3@_Y3MS;53=63F?kjRl`A]_JLE_[:IA985:<1?6gi@W`N^YS_A^U2LF=927=1O4hiEY[KVWIQM_R9NG><8:?:C<hdDZNPBGAD"[t//5%6::6]]

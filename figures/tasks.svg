@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to measure a turn</title>
+  <desc id="desc">Two balls orbit their midpoint. A die tumbles through a sequence of different top faces.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#3a5465" opacity=".55"/>
+    </pattern>
+    <radialGradient id="amber" cx=".3" cy=".2" r=".85">
+      <stop stop-color="#fff3d1"/><stop offset=".46" stop-color="#ffbc61"/><stop offset="1" stop-color="#d86937"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".3" cy=".2" r=".85">
+      <stop stop-color="#ddfaff"/><stop offset=".48" stop-color="#66ddf6"/><stop offset="1" stop-color="#237ea9"/>
+    </radialGradient>
+    <g id="orbit">
+      <path d="M-73 0 A73 73 0 0 1 40 -61" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M49 -54 L31 -58 L40 -70 Z" fill="currentColor"/>
+    </g>
+    <g id="pip"><circle r="7" fill="#102333"/></g>
+  </defs>
+  <rect width="1120" height="270" rx="18" fill="#0d1c29"/>
+  <rect width="1120" height="270" rx="18" fill="url(#grid)"/>
+  <path d="M560 32V238" stroke="#365063"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#f3f8fa">
+    <g font-size="15" letter-spacing="3" font-weight="bold">
+      <text x="40" y="76" fill="#ffbd76">01 / ORBIT</text>
+      <text x="600" y="76" fill="#73dfef">02 / TUMBLE</text>
+    </g>
+    <g font-size="34" font-weight="bold">
+      <text x="38" y="125">Baoding Balls</text>
+      <text x="598" y="125">Dice Flip</text>
+    </g>
+    <g font-size="20" fill="#bad1df">
+      <text x="40" y="167">Follow the line joining</text>
+      <text x="40" y="194">the two ball centers.</text>
+      <text x="600" y="167">Track which face</text>
+      <text x="600" y="194">comes out on top.</text>
+    </g>
+  </g>
+  <g transform="translate(411 135) rotate(-28)">
+    <circle r="104" fill="none" stroke="#3a5367" stroke-dasharray="3 6"/>
+    <circle r="73" fill="none" stroke="#486479" stroke-dasharray="4 5"/>
+    <path d="M-73 0H73" stroke="#c8e2ea" stroke-width="2"/>
+    <circle r="4" fill="#0d1c29" stroke="#c8e2ea" stroke-width="2"/>
+    <use xlink:href="#orbit" color="#ffb669"/>
+    <use xlink:href="#orbit" color="#60d9f3" transform="rotate(180)"/>
+    <circle cx="-73" r="30" fill="url(#amber)"/>
+    <circle cx="73" r="30" fill="url(#blue)"/>
+  </g>
+  <g transform="translate(958 135)">
+    <path d="M-98 38 A105 105 0 1 1 56 89" fill="none" stroke="#415e70" stroke-dasharray="3 6"/>
+    <path d="M-93 -49 A105 105 0 0 1 90 -54" fill="none" stroke="#79dfec" stroke-width="3"/>
+    <path d="M96 -43 L79 -55 L93 -62 Z" fill="#79dfec"/>
+    <g transform="rotate(12)" stroke-linejoin="round" stroke-width="6">
+      <path d="M0 -78L68 -42L0 -6L-68 -42Z" fill="#e7f8fa" stroke="#e7f8fa"/>
+      <path d="M-68 -42L0 -6V75L-68 39Z" fill="#ffb461" stroke="#ffb461"/>
+      <path d="M68 -42L0 -6V75L68 39Z" fill="#5dd1e8" stroke="#5dd1e8"/>
+      <use xlink:href="#pip" transform="translate(0 -42) scale(1.42 .78)"/>
+      <g transform="matrix(.85 .45 0 1 -34 16)">
+        <use xlink:href="#pip" x="-21" y="-21"/><use xlink:href="#pip" x="21" y="21"/>
+      </g>
+      <g transform="matrix(.85 -.45 0 1 34 16)">
+        <use xlink:href="#pip" x="-21" y="21"/><use xlink:href="#pip"/><use xlink:href="#pip" x="21" y="-21"/>
+      </g>
+    </g>
+  </g>
+</svg>

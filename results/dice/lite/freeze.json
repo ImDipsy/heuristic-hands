@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-29T08:38:43.350915+00:00",
+  "sha256": {
+    "simulate.py": "d74135b855d1e96e6cc415e5e2ba099ead846c2c3783a441ed231ad6228d4e99",
+    "metrics.py": "6a21d2b164981b3699223c964ee29f3180ab99e7fb24d07cee2fee0c797e6216",
+    "scene.py": "cb0c4badb8db5ed53bf9311aa3f245bb57000e8f10a84f33bd1c85ecbce182bf",
+    "evaluate.py": "dd6fa0686d0c1a8551cc4c914dff9829d3e5bd7426a0b8739de595db3accec96",
+    "docs/TASK.md": "23022f3fcbd0924c7a1d7337a639c2a1b84b70003670e6ae234d6eac51a922ca",
+    "policies/wuji.py": "01b773168b19e2b321baf2da562baa4f5b9ee4a601553ca99ffada59abda1fd6",
+    "v2/policies/wuji.py": "f8682a4422173fddcce4a4b4d6ece38ed2cebf71597e177cd614c16574c8c6c7",
+    "v2/policies/wuji_lite.py": "27c19deaa8fbfdea48a56a5e5fde2f87cf40c813ab7a4cb56e2509268b905f33",
+    "v2/docs/PROTOCOL.md": "99a51e0fceda4e00e8a4e95083a8865595f98f55f3648289db2ac626b49d258b",
+    "v2/benchmark.py": "372b1c5a2b97348875c1139d8999649294bc13309241e2e0689a82e97518da99",
+    "v2/evidence/split.json": "c990cfd46d25141eacb9f893680d85ca70a64312fd7a88b9aa2860b83f4f1900",
+    "v2/evidence/validation.json": "39eba34a77e62f6301a0409698c53c7e2ff5dd44fc075f3d614aa44826056479",
+    "v2/evidence/wuji_shortlist.npz": "2019fbf7e372bbdbe023e0cc4dd0aaf38e610b910b17cc94a6a7bbabca2c71b9",
+    "v2/evidence/wuji_full.py": "2bb415ce9dd9d30dec4bee89e7bc54a9217fe383812b933bc24c8511d5823894",
+    "v2/evidence/compact_selection.json": "2df3ec17c8162857820abe7c83159dba33fe2b65b589283bb0f05cef594aba57",
+    "v2/evidence/compact.npz": "81d180342c895531c77bcede87bc16942a928c6ba98d011618bcfcb870162bb2",
+    "v2/evidence/wuji_selection.json": "770c0ffe48a78365367752ffb75ac679f95de13d45d52faafbcc85c4bebe0d37"
+  }
+}

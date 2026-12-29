@@ -1,0 +1,9 @@
+*.md text eol=lf
+*.py text eol=lf
+baoding/clock.py -text
+baoding/pinky.py -text
+dice/lite.py -text
+dice/paced.py -text
+assets/** -text
+results/** -text
+figures/** -text
